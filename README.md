@@ -1,6 +1,7 @@
 # Simple Dot Matrix Clock
 
 Arduino-based digital clock using 8x8 LED dot matrix displays with automatic brightness control.
+![image](https://github.com/user-attachments/assets/bf401d53-4b48-4e13-80bb-b2beb4c0846b)
 
 ## Features
 
