@@ -72,7 +72,7 @@ unsigned long blinkMillis;
 bool isBlinkOn;
 
 unsigned long brightnessMillis;
-int currentBrightness = 0;
+int currentBrightness = -1;  // -1 forces setIntensity() on first call
 
 // Number bitmaps
 const byte kNumber[][8] = {
